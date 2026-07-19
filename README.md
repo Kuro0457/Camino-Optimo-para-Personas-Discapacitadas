@@ -4,7 +4,7 @@ Aplicación de escritorio en Java para el cálculo de **rutas accesibles** dentr
 
 El usuario carga la imagen de un plano, dibuja sobre ella un grafo (nodos y caminos) con el mouse, marca los obstáculos de cada tramo (rampas, escaleras, caminos bacheados, obstáculos elevados) y luego obtiene la ruta más corta que su perfil puede transitar sin cruzar tramos inaccesibles para él.
 
-> 🔗 Repositorio: `<AGREGA_AQUI_LA_URL_DE_TU_REPOSITORIO_GITHUB>`
+> 🔗 Repositorio: `https://github.com/Kuro0457/Camino-Optimo-para-Personas-Discapacitadas`
 
 ---
 
@@ -68,7 +68,7 @@ java -version
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <AGREGA_AQUI_LA_URL_DE_TU_REPOSITORIO_GITHUB>
+git clone <https://github.com/Kuro0457/Camino-Optimo-para-Personas-Discapacitadas>
 ```
 
 ### 2. Abrir el proyecto en NetBeans
@@ -141,4 +141,4 @@ mvn exec:java
 
 ## Autor
 
-Proyecto académico desarrollado por Axel — Ingeniería en Computación.
+Proyecto del Tema 6 "Grafos" desarrollado por Axel — Ingeniería en Informatica - Tecnicas de Programacion 3.
