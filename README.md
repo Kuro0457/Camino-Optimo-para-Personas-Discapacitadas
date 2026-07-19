@@ -68,7 +68,7 @@ java -version
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <https://github.com/Kuro0457/Camino-Optimo-para-Personas-Discapacitadas>
+git clone https://github.com/Kuro0457/Camino-Optimo-para-Personas-Discapacitadas
 ```
 
 ### 2. Abrir el proyecto en NetBeans
