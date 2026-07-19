@@ -141,4 +141,4 @@ mvn exec:java
 
 ## Autor
 
-Proyecto del Tema 6 "Grafos" desarrollado por Axel — Ingeniería en Informatica - Tecnicas de Programacion 3.
+Proyecto del Tema 6 "Grafos" desarrollado por Axel Barreto — Ingeniería en Informatica - Tecnicas de Programacion 3 - Semestre 4.
