@@ -4,7 +4,6 @@ Aplicación de escritorio en Java para el cálculo de **rutas accesibles** dentr
 
 El usuario carga la imagen de un plano, dibuja sobre ella un grafo (nodos y caminos) con el mouse, marca los obstáculos de cada tramo (rampas, escaleras, caminos bacheados, obstáculos elevados) y luego obtiene la ruta más corta que su perfil puede transitar sin cruzar tramos inaccesibles para él.
 
-> 🔗 Repositorio: `https://github.com/Kuro0457/Camino-Optimo-para-Personas-Discapacitadas`
 
 ---
 
